@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border:none;
+}
+.navbar{
+    background-color: #F3D7B7;
+    display: flex;
+}
+.cofe-logo{
+    padding-top: 22px;
+    padding-left: 50px;
+    padding-right: 803px;
+}
+li, a:hover{
+    color: #0A775F;
+}
+nav, ul, li{
+    display: flex;
+    gap: 40px;
+    margin-top: 10px;
+}
+li, a{
+    color: #333333;
+        
+}
+main{
+    
+}
+.section1{
+    display: flex;
+    background-color: #F3D7B7;
+}
+.cofe-text__div{
+    margin-left: 50px;
+}
+.cofe-text__div-text{
+    font-size: 64px;
+    width: 447px;
+    padding-top: 130px;
+    padding-bottom: 47px;
+}
+.cofe-text__div-text2{
+    width: 464px;
+    font-size: 16px;
+    padding-bottom: 47px;
+}
+.cofe-text__div-button{
+    font-size: 16px;
+    text-align: center;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: #0A775F;
+    border-radius: 100px;
+    width: 193px;
+    bottom: 0;
+    left: 0;
+    margin-bottom: 257px;
+    color: white;
+}
+.cofe-img{
+    position: relative;
+    left: 216px;
+    top: 130px;
+}
+.cofe-img__animatsion{
+    margin-top: 60px;
+    width: 160px;
+    height: 160px;
+    position: absolute;
+    margin-left: 128px;
+    z-index: 1;
+    animation: homework 3s infinite alternate;
+}
+@keyframes homework {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.box1{
+    display: flex;
+}
+.box1-bag__text{
+    margin-left: 117.32px;
+    margin-top: 163px;
+}
+.section2-title__text{
+    font-size: 50px;
+    text-align: center;
+    margin-top: 130px;
+}
+.box1-bag__img{
+    margin-top: 42px;
+    margin-left: 163.45px;
+}
+.box1-bag__img:hover{
+    width: 470px;
+}
+.box1-bag__text1{
+    font-size: 48px;
+
+}
+.box1-bag__text2{
+    font-size: 22px;
+    width: 400px;
+    margin-top: 10px;
+}
+.box2{
+    display: flex;
+}
+.box2-bag__img{
+    margin-left: 117.32px;
+}
+.box2-bag__text{
+    margin-left: 320.89px;
+}
+footer{
+    background-color: #F3D7B7;
+    display: flex;
+}
+.logo{
+    margin: 71px 254px 74px 42px;
+}
+.footer1{
+    margin-top: 64px;
+
+}
+.footer-img{
+    display: flex;
+    gap: 30px;
+    margin-left: 331px;
+    margin-top: 65px;
+}
+.footer-img1{
+    width: 30px;
+    height: 30px;
+}
